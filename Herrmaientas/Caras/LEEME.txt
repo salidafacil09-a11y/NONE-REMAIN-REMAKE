@@ -1,0 +1,9 @@
+Cómo se pintan los gestos
+-------------------------
+pintar.sh      pinta todo de nuevo (arte/gestos_*.webp y arte/gestos.json), o arma una hoja para mirarlos
+prot.py, prot_g.py   leen los modelos que usa el juego · base_c.py busca los triángulos de la cara
+pinta_c.py     dibuja ojos, cejas y bocas sobre la cara original de cada protagonista (los colores salen de su propia textura)
+pinta_g.py     lo mismo con los cuatro enemigos
+
+Cada lámina tiene 12 casilleros de ojos con cejas y 16 de bocas. El primero de cada uno es la cara tal como viene en el modelo: no se la toca.
+Cuál se ve en cada momento lo decide el juego (src/caras.js).
